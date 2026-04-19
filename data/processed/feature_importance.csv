@@ -1,0 +1,39 @@
+Feature,Importance
+Tenure,0.197
+CashbackAmount,0.084
+CustomerValue,0.077
+WarehouseToHome,0.062
+Complain,0.055
+NumberOfAddress,0.054
+OrderAmountHikeFromlastYear,0.052
+DaySinceLastOrder,0.051
+SatisfactionScore,0.043
+NumberOfDeviceRegistered,0.033
+CityTier,0.021
+MaritalStatus_Single,0.021
+CouponUsed,0.021
+OrderCount,0.02
+HourSpendOnApp,0.015
+PreferedOrderCat_Mobile Phone,0.014
+PreferredLoginDevice_Computer,0.013
+MaritalStatus_Married,0.013
+PreferedOrderCat_Laptop & Accessory,0.013
+Gender_Male,0.013
+PreferredPaymentMode_Debit Card,0.012
+Gender_Female,0.012
+PreferredPaymentMode_E wallet,0.012
+PreferredPaymentMode_Credit Card,0.011
+PreferredLoginDevice_Mobile Phone,0.01
+PreferredPaymentMode_COD,0.009
+PreferredLoginDevice_Phone,0.008
+PreferedOrderCat_Fashion,0.007
+PreferedOrderCat_Mobile,0.006
+MaritalStatus_Divorced,0.006
+Segments_MediumValue,0.006
+Segments_HighValue,0.006
+PreferredPaymentMode_UPI,0.005
+Segments_LowValue,0.005
+PreferredPaymentMode_CC,0.004
+PreferredPaymentMode_Cash on Delivery,0.002
+PreferedOrderCat_Grocery,0.002
+PreferedOrderCat_Others,0.002

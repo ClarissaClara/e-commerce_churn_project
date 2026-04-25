@@ -32,10 +32,10 @@ The project simulates a real-world data analytics workflow from raw data process
 
 ## 🛠️ Tools & Technologies
 
+- Excel (Initial exploration)
 - Python (Pandas, NumPy, Scikit-learn)
 - SQL (Data querying & aggregation)
 - Power BI (Dashboard & visualization)
-- Excel (Initial exploration)
 
 ---
 ## 🔄 Project Workflow
@@ -117,14 +117,6 @@ Customers were segmented based on value and activity:
 - Deploy model as a real-time churn prediction API  
 - Add time-series analysis for churn trends  
 - Integrate external data sources (marketing campaigns, demographics)  
-
----
-
-## 👨‍💻 Author
-
-- Name: Clarissa Clara
-- Course: Information Technology  
-- Interest: Data Analytics, Data Science, Business Intelligence  
 
 ---
 
